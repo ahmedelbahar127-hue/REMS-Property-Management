@@ -8,7 +8,7 @@
 
 منصة ويب عربية لتنظيم عمليات إدارة العقارات والوحدات والمستأجرين والعقود والتحصيلات والمصروفات من مكان واحد.
 
-[استعراض ملفات المشروع](https://github.com/ahmedelbahar127-hue/gemini-test) · [الإبلاغ عن مشكلة](https://github.com/ahmedelbahar127-hue/gemini-test/issues)
+[استعراض ملفات المشروع](https://github.com/ahmedelbahar127-hue/REMS-Property-Management) · [الإبلاغ عن مشكلة](https://github.com/ahmedelbahar127-hue/REMS-Property-Management/issues)
 
 </div>
 
@@ -37,7 +37,7 @@
 2. فك ضغط ملف ZIP إن كنت تستخدم الحزمة المضغوطة.
 3. افتح ملف HTML الرئيسي في متصفح حديث.
 
-رابط الاستنساخ: https://github.com/ahmedelbahar127-hue/gemini-test.git
+رابط الاستنساخ: https://github.com/ahmedelbahar127-hue/REMS-Property-Management.git
 
 ## الملفات المشار إليها
 
