@@ -1,0 +1,462 @@
+{
+  "isSampleData": false,
+  "properties": [
+    {
+      "id": "P-6Z84B",
+      "name": "برج الأفق التجاري (اختبار)",
+      "building": "المبنى الرئيسي A",
+      "type": "تجاري",
+      "city": "الرياض - حي العليا (محدّث)",
+      "address": "طريق الملك فهد التجاري",
+      "notes": "برج مكاتب تجريبي — 12 طابق"
+    },
+    {
+      "id": "P-GPK0F",
+      "name": "مجمع الواحة السكني (اختبار)",
+      "building": "عمارة الياسمين B",
+      "type": "سكني",
+      "city": "جدة - الشاطئ",
+      "address": "شارع الأمير فيصل بن فهد",
+      "notes": "مجمع شقق سكنية تجريبي"
+    },
+    {
+      "id": "P-FI144",
+      "name": "مركز النخبة المختلط (اختبار)",
+      "building": "مبنى النخبة C",
+      "type": "تجاري وسكني",
+      "city": "الدمام - الشاطئ الشرقي",
+      "address": "طريق الخليج العربي",
+      "notes": "مكاتب ومحلات تجارية تجريبية"
+    }
+  ],
+  "units": [
+    {
+      "id": "U-YR3VS",
+      "propertyId": "P-6Z84B",
+      "number": "OF-101",
+      "type": "مكتب",
+      "rent": 48000,
+      "status": "مؤجرة",
+      "notes": "مساحة 120 م² — الدور الأول"
+    },
+    {
+      "id": "U-XWMAG",
+      "propertyId": "P-6Z84B",
+      "number": "OF-102",
+      "type": "مكتب",
+      "rent": 60000,
+      "status": "مؤجرة",
+      "notes": "مساحة 150 م² — الدور الثاني"
+    },
+    {
+      "id": "U-ZYSBV",
+      "propertyId": "P-GPK0F",
+      "number": "WH-201",
+      "type": "شقة",
+      "rent": 36000,
+      "status": "مؤجرة",
+      "notes": "مساحة 140 م² — 3 غرف وصالة"
+    },
+    {
+      "id": "U-RIK3G",
+      "propertyId": "P-GPK0F",
+      "number": "WH-202",
+      "type": "شقة",
+      "rent": 30000,
+      "status": "شاغرة",
+      "notes": "مساحة 110 م² — غرفتان وصالة"
+    },
+    {
+      "id": "U-LNXWZ",
+      "propertyId": "P-FI144",
+      "number": "NK-301",
+      "type": "محل",
+      "rent": 72000,
+      "status": "مؤجرة",
+      "notes": "مساحة 95 م² — واجهة رئيسية"
+    },
+    {
+      "id": "U-ML0XI",
+      "propertyId": "P-FI144",
+      "number": "NK-302",
+      "type": "مكتب",
+      "rent": 26500,
+      "status": "شاغرة",
+      "notes": "مساحة 70 م² — شاغرة جاهزة للتأجير"
+    }
+  ],
+  "tenants": [
+    {
+      "id": "T-FJNLC",
+      "name": "شركة سحاب للتقنية (وهمي)",
+      "idNumber": "7011000101",
+      "mobile": "0500000101",
+      "email": "sahab@test.example",
+      "propertyId": "P-6Z84B",
+      "unitId": "U-YR3VS",
+      "contractNo": "CNT-2026-101",
+      "startDate": "2026-11-25",
+      "endDate": "2027-11-25",
+      "rent": 48000,
+      "frequency": "نصف سنوي",
+      "deposit": 5000,
+      "notes": ""
+    },
+    {
+      "id": "T-FR3J2",
+      "name": "مؤسسة رافد للتجارة (وهمي)",
+      "idNumber": "7011000102",
+      "mobile": "0500000102",
+      "email": "rafid@test.example",
+      "propertyId": "P-6Z84B",
+      "unitId": "U-XWMAG",
+      "contractNo": "CNT-2026-102",
+      "startDate": "2026-11-25",
+      "endDate": "2027-11-25",
+      "rent": 60000,
+      "frequency": "ربع سنوي",
+      "deposit": 6000,
+      "notes": ""
+    },
+    {
+      "id": "T-MFRGV",
+      "name": "أحمد منصور السالم (وهمي)",
+      "idNumber": "1099000103",
+      "mobile": "0555550103",
+      "email": "ahmad@test.example",
+      "propertyId": "P-GPK0F",
+      "unitId": "U-ZYSBV",
+      "contractNo": "CNT-2026-201",
+      "startDate": "2026-11-25",
+      "endDate": "2027-11-25",
+      "rent": 36000,
+      "frequency": "شهري",
+      "deposit": 3000,
+      "notes": ""
+    },
+    {
+      "id": "T-HTFTF",
+      "name": "مجموعة طيف الغذائية (وهمي)",
+      "idNumber": "7011000104",
+      "mobile": "0500000104",
+      "email": "taif@test.example",
+      "propertyId": "P-FI144",
+      "unitId": "U-LNXWZ",
+      "contractNo": "CNT-2026-301",
+      "startDate": "2026-11-25",
+      "endDate": "2027-11-25",
+      "rent": 72000,
+      "frequency": "سنوي",
+      "deposit": 10000,
+      "notes": ""
+    }
+  ],
+  "contracts": [
+    {
+      "id": "C-1PD8J",
+      "contractNo": "CNT-2026-101",
+      "tenantId": "T-FJNLC",
+      "propertyId": "P-6Z84B",
+      "unitId": "U-YR3VS",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "value": 48000,
+      "frequency": "نصف سنوي",
+      "deposit": 5000,
+      "status": "نشط",
+      "notes": ""
+    },
+    {
+      "id": "C-KREWP",
+      "contractNo": "CNT-2026-102",
+      "tenantId": "T-FR3J2",
+      "propertyId": "P-6Z84B",
+      "unitId": "U-XWMAG",
+      "startDate": "2026-03-01",
+      "endDate": "2027-02-28",
+      "value": 60000,
+      "frequency": "ربع سنوي",
+      "deposit": 6000,
+      "status": "نشط",
+      "notes": ""
+    },
+    {
+      "id": "C-PZ5VO",
+      "contractNo": "CNT-2026-201",
+      "tenantId": "T-MFRGV",
+      "propertyId": "P-GPK0F",
+      "unitId": "U-ZYSBV",
+      "startDate": "2026-06-01",
+      "endDate": "2027-05-31",
+      "value": 36000,
+      "frequency": "شهري",
+      "deposit": 3000,
+      "status": "نشط",
+      "notes": "تمت مراجعة العقد وتحديث بيانات المستأجر"
+    },
+    {
+      "id": "C-3SCLF",
+      "contractNo": "CNT-2026-301",
+      "tenantId": "T-HTFTF",
+      "propertyId": "P-FI144",
+      "unitId": "U-LNXWZ",
+      "startDate": "2026-01-15",
+      "endDate": "2027-01-14",
+      "value": 72000,
+      "frequency": "سنوي",
+      "deposit": 10000,
+      "status": "نشط",
+      "notes": ""
+    }
+  ],
+  "collections": [
+    {
+      "id": "PAY-2MIT0",
+      "contractId": "",
+      "tenantId": "T-HTFTF",
+      "propertyId": "P-FI144",
+      "unitId": "U-LNXWZ",
+      "dueDate": "2026-01-15",
+      "amountDue": 72000,
+      "amountPaid": 72000,
+      "paidDate": "2026-01-14",
+      "method": "شيك",
+      "receiptNo": "REC-301-A",
+      "cancelled": false,
+      "notes": "إيجار سنوي كامل"
+    },
+    {
+      "id": "PAY-Y1L8V",
+      "contractId": "",
+      "tenantId": "T-MFRGV",
+      "propertyId": "P-GPK0F",
+      "unitId": "U-ZYSBV",
+      "dueDate": "2026-11-10",
+      "amountDue": 3000,
+      "amountPaid": 1250.75,
+      "paidDate": "2026-11-12",
+      "method": "نقدي",
+      "receiptNo": "REC-201-P1",
+      "cancelled": false,
+      "notes": "إيجار شهري متأخر — سداد جزئي بالهللات"
+    },
+    {
+      "id": "PAY-OI5I4",
+      "contractId": "",
+      "tenantId": "T-FR3J2",
+      "propertyId": "P-6Z84B",
+      "unitId": "U-XWMAG",
+      "dueDate": "2026-11-15",
+      "amountDue": 15000,
+      "amountPaid": 15000,
+      "paidDate": "2026-11-25",
+      "method": "تحويل بنكي",
+      "receiptNo": "REC-102-P1",
+      "cancelled": false,
+      "notes": "قسط ربع سنوي — اختبار تعدد الدفعات"
+    },
+    {
+      "id": "PAY-EK8C1",
+      "contractId": "",
+      "tenantId": "T-FJNLC",
+      "propertyId": "P-6Z84B",
+      "unitId": "U-YR3VS",
+      "dueDate": "2026-12-01",
+      "amountDue": 24000,
+      "amountPaid": 0,
+      "paidDate": "",
+      "method": "تحويل بنكي",
+      "receiptNo": "",
+      "cancelled": false,
+      "notes": "الدفعة النصف سنوية الثانية — تستحق قريبًا"
+    },
+    {
+      "id": "PAY-9EV3P",
+      "contractId": "",
+      "tenantId": "T-FJNLC",
+      "propertyId": "P-6Z84B",
+      "unitId": "U-YR3VS",
+      "dueDate": "2026-07-01",
+      "amountDue": 24000,
+      "amountPaid": 24000,
+      "paidDate": "2026-06-28",
+      "method": "تحويل بنكي",
+      "receiptNo": "REC-101-A",
+      "cancelled": false,
+      "notes": "الدفعة النصف سنوية الأولى — تحصيل كامل"
+    }
+  ],
+  "readAlerts": [],
+  "activities": [
+    {
+      "id": "ACT-7Z0RN",
+      "time": "2026-11-25",
+      "text": "تعديل العقد: CNT-2026-102"
+    },
+    {
+      "id": "ACT-NMMVM",
+      "time": "2026-11-25",
+      "text": "تعديل العقد: CNT-2026-102"
+    },
+    {
+      "id": "ACT-XXOBU",
+      "time": "2026-11-25",
+      "text": "تعديل العقد: CNT-2026-102"
+    },
+    {
+      "id": "ACT-7FUUI",
+      "time": "2026-11-25",
+      "text": "تعديل العقد: CNT-2026-201"
+    },
+    {
+      "id": "ACT-Z1NU5",
+      "time": "2026-11-25",
+      "text": "تعديل المستأجر: أحمد منصور السالم (وهمي)"
+    },
+    {
+      "id": "ACT-50SLL",
+      "time": "2026-11-25",
+      "text": "تعديل الوحدة: NK-302"
+    },
+    {
+      "id": "ACT-F3GHC",
+      "time": "2026-11-25",
+      "text": "تعديل العقار: برج الأفق التجاري (اختبار)"
+    },
+    {
+      "id": "ACT-SEUE7",
+      "time": "2026-11-25",
+      "text": "تم تحصيل 5,499.50 ر.س من مؤسسة رافد للتجارة (وهمي)."
+    },
+    {
+      "id": "ACT-WQ4ES",
+      "time": "2026-11-25",
+      "text": "تم تحصيل 4,500.50 ر.س من مؤسسة رافد للتجارة (وهمي)."
+    },
+    {
+      "id": "ACT-R8HNB",
+      "time": "2026-11-25",
+      "text": "تسجيل دفعة للمستأجر أحمد منصور السالم (وهمي) بمبلغ 5,000 ر.س."
+    },
+    {
+      "id": "ACT-9K9PX",
+      "time": "2026-11-25",
+      "text": "تسجيل دفعة للمستأجر مجموعة طيف الغذائية (وهمي) بمبلغ 72,000 ر.س."
+    },
+    {
+      "id": "ACT-UN4R3",
+      "time": "2026-11-25",
+      "text": "تسجيل دفعة للمستأجر أحمد منصور السالم (وهمي) بمبلغ 3,000 ر.س."
+    },
+    {
+      "id": "ACT-DEM3W",
+      "time": "2026-11-25",
+      "text": "تسجيل دفعة للمستأجر مؤسسة رافد للتجارة (وهمي) بمبلغ 15,000 ر.س."
+    },
+    {
+      "id": "ACT-UY8R1",
+      "time": "2026-11-25",
+      "text": "تسجيل دفعة للمستأجر شركة سحاب للتقنية (وهمي) بمبلغ 24,000 ر.س."
+    },
+    {
+      "id": "ACT-G6VPM",
+      "time": "2026-11-25",
+      "text": "تسجيل دفعة للمستأجر شركة سحاب للتقنية (وهمي) بمبلغ 24,000 ر.س."
+    },
+    {
+      "id": "ACT-15MCH",
+      "time": "2026-11-25",
+      "text": "إنشاء العقد: CNT-2026-301"
+    },
+    {
+      "id": "ACT-ISWBQ",
+      "time": "2026-11-25",
+      "text": "إنشاء العقد: CNT-2026-201"
+    },
+    {
+      "id": "ACT-OULSZ",
+      "time": "2026-11-25",
+      "text": "إنشاء العقد: CNT-2026-102"
+    },
+    {
+      "id": "ACT-WOOT0",
+      "time": "2026-11-25",
+      "text": "إنشاء العقد: CNT-2026-101"
+    },
+    {
+      "id": "ACT-NGLW3",
+      "time": "2026-11-25",
+      "text": "إضافة المستأجر: مجموعة طيف الغذائية (وهمي)"
+    },
+    {
+      "id": "ACT-5F5VL",
+      "time": "2026-11-25",
+      "text": "إضافة المستأجر: أحمد منصور السالم (وهمي)"
+    },
+    {
+      "id": "ACT-AAP91",
+      "time": "2026-11-25",
+      "text": "إضافة المستأجر: مؤسسة رافد للتجارة (وهمي)"
+    },
+    {
+      "id": "ACT-FI79V",
+      "time": "2026-11-25",
+      "text": "إضافة المستأجر: شركة سحاب للتقنية (وهمي)"
+    },
+    {
+      "id": "ACT-DR1NB",
+      "time": "2026-11-25",
+      "text": "إضافة الوحدة: NK-302"
+    },
+    {
+      "id": "ACT-N43UU",
+      "time": "2026-11-25",
+      "text": "إضافة الوحدة: NK-301"
+    },
+    {
+      "id": "ACT-0U8DZ",
+      "time": "2026-11-25",
+      "text": "إضافة الوحدة: WH-202"
+    },
+    {
+      "id": "ACT-YZ6EM",
+      "time": "2026-11-25",
+      "text": "إضافة الوحدة: WH-201"
+    },
+    {
+      "id": "ACT-YOYXV",
+      "time": "2026-11-25",
+      "text": "إضافة الوحدة: OF-999-DEL"
+    },
+    {
+      "id": "ACT-VBTC1",
+      "time": "2026-11-25",
+      "text": "إضافة الوحدة: OF-102"
+    },
+    {
+      "id": "ACT-P9S8K",
+      "time": "2026-11-25",
+      "text": "إضافة الوحدة: OF-101"
+    },
+    {
+      "id": "ACT-743TQ",
+      "time": "2026-11-25",
+      "text": "إضافة العقار: مركز النخبة المختلط (اختبار)"
+    },
+    {
+      "id": "ACT-AZSJJ",
+      "time": "2026-11-25",
+      "text": "إضافة العقار: مجمع الواحة السكني (اختبار)"
+    },
+    {
+      "id": "ACT-4A5A0",
+      "time": "2026-11-25",
+      "text": "إضافة العقار: برج الأفق التجاري (اختبار)"
+    },
+    {
+      "id": "ACT-0TMVP",
+      "time": "2026-11-25",
+      "text": "تم مسح البيانات التجريبية وتصفير النظام للبدء بالبيانات الفعلية."
+    }
+  ]
+}
